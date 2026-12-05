@@ -61,6 +61,17 @@
   </picture>
 </p>
 
+<table align="center">
+  <tr>
+    <td align="left" valign="middle">
+      <img src="https://streak-stats.demolab.com?user=nageshnnazare&amp;theme=transparent&amp;hide_border=true&amp;ring=86EFAC&amp;fire=86EFAC&amp;currStreakLabel=86EFAC&amp;currStreakNum=86EFAC&amp;sideLabels=94A3B8&amp;sideNums=86EFAC&amp;dates=94A3B8" alt="GitHub streak" />
+    </td>
+    <td align="right" valign="middle">
+      <a href="https://daily.dev/nageshnazare"><img src="https://api.daily.dev/devcards/v2/V9T77ZTxHsLVM02XOyYGS.png?r=fae" height="195" alt="Nagesh Nazare's Dev Card"/></a>
+    </td>
+  </tr>
+</table>
+
 ---
 
 <!-- Git Koi --> 
@@ -77,8 +88,12 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nageshnnazare&layout=compact&theme=transparent&title_color=818cf8&text_color=94a3b8&border_color=1e293b&hide_border=false" alt="Top Languages" height="165" />
 </p> -->
 
----
+<!-- --- -->
 
+
+
+
+<!--
 ### 📚 Featured Repos & Know-Hows
 
 <div align="center">
@@ -119,5 +134,6 @@
   </p>
 
 </div>
+-->
 
----
+<!-- --- -->
