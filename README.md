@@ -61,7 +61,7 @@
   </picture>
 </p>
 
-<table align="center">
+<!-- <table align="center">
   <tr>
     <td align="left" valign="middle">
       <img src="https://streak-stats.demolab.com?user=nageshnnazare&amp;theme=transparent&amp;hide_border=true&amp;ring=86EFAC&amp;fire=86EFAC&amp;currStreakLabel=86EFAC&amp;currStreakNum=86EFAC&amp;sideLabels=94A3B8&amp;sideNums=86EFAC&amp;dates=94A3B8" alt="GitHub streak" />
@@ -70,7 +70,7 @@
       <a href="https://daily.dev/nageshnazare"><img src="https://api.daily.dev/devcards/v2/V9T77ZTxHsLVM02XOyYGS.png?r=fae" height="195" alt="Nagesh Nazare's Dev Card"/></a>
     </td>
   </tr>
-</table>
+</table> -->
 
 ---
 
